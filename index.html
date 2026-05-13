@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AstraLife — Premium 3D Life OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mesh mesh-a"></div>
+  <div class="mesh mesh-b"></div>
+
+  <main class="shell">
+    <header class="glass card-3d topbar">
+      <div>
+        <p class="label">Premium Personal Life System</p>
+        <h1>AstraLife</h1>
+      </div>
+      <div class="top-metrics">
+        <div class="pill" id="focusScore">🎯 Focus 0%</div>
+        <div class="pill" id="todayDate"></div>
+      </div>
+    </header>
+
+    <section class="glass card-3d composer">
+      <h2>Create Intentional Task</h2>
+      <div class="form-grid">
+        <input id="taskInput" type="text" maxlength="120" placeholder="Ex: 30 min workout + hydrate" />
+        <select id="taskCategory">
+          <option>Health</option>
+          <option>Mind</option>
+          <option>Career</option>
+          <option>Family</option>
+          <option>Finance</option>
+          <option>Home</option>
+        </select>
+        <select id="taskPriority">
+          <option value="high">High</option>
+          <option value="medium" selected>Medium</option>
+          <option value="low">Low</option>
+        </select>
+        <input id="taskTime" type="time" />
+        <button id="addTaskBtn">+ Add Mission</button>
+      </div>
+    </section>
+
+    <section class="layout">
+      <article class="glass card-3d">
+        <div class="head-row">
+          <h2>Mission Deck</h2>
+          <span id="taskCount">0 tasks</span>
+        </div>
+        <ul id="taskList" class="task-list"></ul>
+      </article>
+
+      <aside class="glass card-3d coach">
+        <div class="head-row">
+          <h2>AI Life Strategist</h2>
+          <span class="pulse"></span>
+        </div>
+        <p id="insight" class="insight">Add a task and I’ll shape your ideal next move.</p>
+        <button id="optimizeBtn" class="ghost">Optimize My Day</button>
+        <div class="progress-wrap">
+          <label>Completion</label>
+          <div class="progress"><span id="progressFill"></span></div>
+        </div>
+        <div class="mini-stats">
+          <div><strong id="doneCount">0</strong><span>Done</span></div>
+          <div><strong id="pendingCount">0</strong><span>Pending</span></div>
+          <div><strong id="highCount">0</strong><span>High</span></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
